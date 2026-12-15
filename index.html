@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calculator portrait">
+        <!-- Rotate Button -->
+        <div id="rotateBtn" class="rotateBtn">
+            <span>⟳</span>
+        </div>
+
+        <!-- Display -->
+        <div class="display" id="display">0</div>
+
+        <!-- Toggle Scientific Button -->
+        <button id="toggleScientificBtn" class="toggleScientificBtn">Scientific Functions ▼</button>
+
+        <!-- Scientific Section -->
+        <div id="scientificSection" class="scientific">
+            <button data-value="(">(</button>
+            <button data-value=")">)</button>
+            <button data-value="mc">mc</button>
+            <button data-value="m+">m+</button>
+            <button data-value="m-">m-</button>
+            <button data-value="mr">mr</button>
+
+            <button data-value="x²">x²</button>
+            <button data-value="x³">x³</button>
+            <button data-value="xʸ">xʸ</button>
+            <button data-value="eˣ">eˣ</button>
+            <button data-value="10ˣ">10ˣ</button>
+
+            <button data-value="1/x">1/x</button>
+            <button data-value="√x">√x</button>
+            <button data-value="∛x">∛x</button>
+            <button data-value="ʸ√x">ʸ√x</button>
+            <button data-value="ln">ln</button>
+            <button data-value="log₁₀">log₁₀</button>
+
+            <button data-value="x!">x!</button>
+            <button data-value="sin">sin</button>
+            <button data-value="cos">cos</button>
+            <button data-value="tan">tan</button>
+            <button data-value="e">e</button>
+            <button data-value="EE">EE</button>
+
+            <button data-value="Rand" class="center">Rand</button>
+            <button data-value="sinh">sinh</button>
+            <button data-value="cosh">cosh</button>
+            <button data-value="tanh">tanh</button>
+            <button data-value="π">π</button>
+            <button data-value="Rad/Deg" id="angleMode">Rad</button>
+        </div>
+
+        <!-- Standard Section -->
+        <div class="standard">
+            <button data-value="⌫" class="gray">⌫</button>
+            <button data-value="C" class="gray">AC</button>
+            <button data-value="%" class="gray">%</button>
+            <button data-value="/" class="orange">÷</button>
+
+            <button data-value="7">7</button>
+            <button data-value="8">8</button>
+            <button data-value="9">9</button>
+            <button data-value="*" class="orange">×</button>
+
+            <button data-value="4">4</button>
+            <button data-value="5">5</button>
+            <button data-value="6">6</button>
+            <button data-value="-" class="orange">−</button>
+
+            <button data-value="1">1</button>
+            <button data-value="2">2</button>
+            <button data-value="3">3</button>
+            <button data-value="+" class="orange">+</button>
+
+            <button data-value="+/-">+/−</button>
+            <button data-value="0">0</button>
+            <button data-value=".">.</button>
+            <button data-value="=" class="orange">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
