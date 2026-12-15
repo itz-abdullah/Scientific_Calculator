@@ -76,10 +76,6 @@ That's it. The calculator will run locally.
 - Use the rotate control to change the calculator layout.
 - Keyboard input is supported for basic calculations.
 
-## Screenshots
-
-Screenshots of the calculator can be added here to demonstrate its interface and different layouts.
-
 ## Future Improvements
 
 - Improve expression parsing and calculation accuracy.
